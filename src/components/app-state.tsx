@@ -1042,7 +1042,7 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
         if (catalogItems.length === 0) return;
 
         setSaleProducts((prev) => {
-          let next = [...prev];
+          const next = [...prev];
           catalogItems.forEach((catalogItem) => {
             const library = libraryProductsRef.current.find(
               (item) => item.id === catalogItem.libraryProductId

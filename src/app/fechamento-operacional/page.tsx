@@ -16,7 +16,6 @@ import {
 } from "@/lib/closing-utils";
 import { formatEventDurationDays } from "@/lib/event-utils";
 import type { OperationalClosingMode } from "@/lib/model";
-import { cn } from "@/lib/utils";
 import { useState } from "react";
 import { CategoryBadge } from "@/components/categories/category-badge";
 import { ProductCategorySelector } from "@/components/categories/category-selector";
